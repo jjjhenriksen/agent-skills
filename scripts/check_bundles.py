@@ -37,9 +37,12 @@ def check(root: Path) -> list[str]:
         for document in sorted(skill.parent.rglob("*.md")):
             tokens = MarkdownIt().parse(document.read_text(encoding="utf-8"))
             for child in (child for token in tokens for child in (token.children or [])):
-                if child.type != "link_open":
+                if child.type == "link_open":
+                    target = child.attrGet("href")
+                elif child.type == "image":
+                    target = child.attrGet("src")
+                else:
                     continue
-                target = child.attrGet("href")
                 url = urlsplit(target)
                 if url.scheme or url.netloc or not url.path:
                     continue
