@@ -42,5 +42,27 @@ class BundleTests(unittest.TestCase):
             self.assertTrue(any("outside.md" in error for error in errors))
 
 
+    def test_markdown_images_check_local_assets(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            skill = root / "example"
+            docs = skill / "docs"
+            docs.mkdir(parents=True)
+            (skill / "SKILL.md").write_text(
+                "---\nname: example\ndescription: Example\n---\n")
+            (docs / "diagram one.png").touch()
+            guide = docs / "guide.md"
+            guide.write_text(
+                "![Included diagram][included]\n\n[included]: diagram%20one.png\n"
+                "![Remote image](https://example.com/diagram.png)\n"
+                "`![An example](example-only.png)`\n")
+            self.assertEqual(bundles.check(root), [])
+            with guide.open("a") as file:
+                file.write("\n![Missing diagram](missing.png)\n")
+            self.assertEqual(bundles.check(root), [
+                "example/docs/guide.md: missing/outside local reference missing.png",
+            ])
+
+
 if __name__ == "__main__":
     unittest.main()
