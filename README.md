@@ -12,6 +12,10 @@ Agent skills for the OpenClaw ecosystem — evidence-tiered review, strategic re
 | [quality-review](quality-review/) | Evidence-first structured review with source-tiered claims — for code, notes, and research |
 | [citation-fixer](citation-fixer/) | Audit and fix provenance in knowledge base notes — every fact gets a source |
 
+## Writing skills
+
+- [Grounded Copy Editor](grounded-copy-editor/SKILL.md): cut boilerplate, verify claims, and preserve voice across messages, briefs, essays, and publications. Copy the complete skill folder into your agent's skills directory. The five-skill installer below does not install it.
+
 ## Hosting and gift skills (review release 0.1.0)
 
 Six independent skills; no agent persona or Christmas appearance plugin required:
