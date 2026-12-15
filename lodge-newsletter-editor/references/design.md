@@ -1,3 +1,0 @@
-# Optional design resource: Impeccable
-
-[Impeccable by Paul Bakaus](https://github.com/pbakaus/impeccable) ([site and docs](https://impeccable.style/)) is a separate design toolkit for coding agents. Use its critique and audit workflows if already enabled and working on a web edition or HTML template. Point them at a concrete rendered page, with the intended audience, template constraints, and the layout problem to solve. Treat findings as suggestions: fix reading order, spacing and contrast before decorative changes. Do not install it automatically, send private copy to a third party, or treat a web audit as evidence that a PDF is print-ready.

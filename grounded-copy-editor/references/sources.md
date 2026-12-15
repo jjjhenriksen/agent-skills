@@ -1,6 +1,6 @@
 # Method credits
 
-This is a new runbook that combines methods from human and agent-written skills. No upstream skill text, private voice samples, or newsletter content is bundled.
+This is a new runbook that combines methods from human and agent-written skills. No upstream skill text, private voice samples, or source drafts is bundled.
 
 - **Claims, attribution, and sentence-level editing:** the local anti-ai-writing skill and the Wikipedia editorial guide [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing). Use it as a checklist, not a detector.
 - **Concrete detail and natural cadence:** the locally developed humanizer-writing skill (human–agent collaboration). Keep its specificity and read-aloud test; don’t impose casual speech on formal copy or add artificial imperfections.

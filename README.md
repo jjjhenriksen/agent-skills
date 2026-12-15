@@ -14,7 +14,7 @@ Agent skills for the OpenClaw ecosystem — evidence-tiered review, strategic re
 
 ## Writing skills
 
-- [Lodge Newsletter Editor](lodge-newsletter-editor/SKILL.md): edit, source, lay out, and proof a Trestle Board or similar newsletter. Give Claude the complete skill folder, or copy it into your OpenClaw workspace's skills directory. The five-skill installer below does not install it.
+- [Grounded Copy Editor](grounded-copy-editor/SKILL.md): cut boilerplate, verify claims, and preserve voice across messages, briefs, essays, and publications. Copy the complete skill folder into your agent's skills directory. The five-skill installer below does not install it.
 
 ## Hosting and gift skills (review release 0.1.0)
 
